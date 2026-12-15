@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Workshop #HTML - FORM</title>
+    <link rel="stylesheet" href="css/mycss.css">
 </head>
 <body>
-
     <h1>Workshop #HTML - FORM</h1>
 
     <form action="" method="post">
