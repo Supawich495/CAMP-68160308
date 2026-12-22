@@ -7,20 +7,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- bootstrap 6 alpha 2 (ตามของอาจารย์) -->
+    <!-- Bootstrap 6.0.0-alpha.2 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous">
     </script>
 
-    <!-- font: คงฟอนต์ธีมไทยเดิม (ถ้าอาจารย์บังคับใช้ Kanit ให้เปลี่ยนลิงก์นี้เป็น Kanit แทน) -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Charmonman:wght@400;700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
         rel="stylesheet">
 
-    <!-- custom css (ถ้าใช้ชื่อ mycss.css ให้แก้เป็น css/mycss.css) -->
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ asset('css/mycss.css') }}" />
 </head>
 
@@ -135,7 +135,7 @@
         </div>
     </div>
 
-    <!-- JS เสริม: คำนวณอายุอัตโนมัติจากวันเกิด (ลบออกได้ถ้าอยากให้เหมือนของอาจารย์เป๊ะ) -->
+    <!-- คำนวณอายุอัตโนมัติจากวันเกิด -->
     <script>
         document.getElementById('dob').addEventListener('change', function () {
             if (!this.value) return;
